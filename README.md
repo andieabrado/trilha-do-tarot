@@ -2,6 +2,8 @@
 
 App para aprender tarot (baralho Waite-Smith) em lições curtas. Funciona sem internet depois da primeira abertura.
 
+**Abrir o app:** https://andieabrado.github.io/trilha-do-tarot/
+
 - 32 lições, 212 consultas para praticar, 10 tipos de tiragem e as 78 cartas.
 - O progresso e o diário ficam só no aparelho de quem usa. Nada é enviado a servidores.
 - Em **Ajustes**: modo escuro, levar o progresso de uma versão para outra e cópia de segurança.
