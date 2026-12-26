@@ -115,4 +115,11 @@ dl{margin:0}dt{font-weight:800;color:var(--elo)}dd{margin:0 0 13px}
 summary{min-height:44px;display:flex;align-items:center;font-weight:700;cursor:pointer}summary::after{content:"+";margin-left:8px;font-size:22px}details[open] summary::after{content:"−"}
 .seg{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink);border-radius:12px;overflow:hidden}.seg button{min-height:48px;font-weight:800}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .lidas{display:flex;align-items:center;gap:14px;margin-bottom:16px}.lidas b{font-size:21px}.lidas span{flex:none}.rot{display:block;margin-top:20px}.rot+.chips{margin-bottom:0}.chips+.m{margin:18px 0 0}
+
+/* evolução */
+:root{--n-maior:#8a5fb0;--n-paus:#d9572f;--n-copas:#2f86a6;--n-espadas:#77858a;--n-ouros:#b98a12}
+.evo{display:flex;justify-content:space-between;align-items:center;gap:14px;width:100%;text-align:left;padding-block:14px;background:var(--caixa)}.evo b{display:block;font-size:18px}.evo span span{color:var(--mute)}.evo svg{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.nps{display:grid;gap:14px;margin-top:14px}.nps>div>span{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:5px}.grade.tr{grid-template-columns:repeat(3,minmax(0,1fr))}
+.bal{background:var(--bg);border-radius:14px 14px 14px 4px;padding:14px 16px;margin:0 18px 12px 0;overflow-wrap:anywhere}.bal p{margin:0 0 9px}.bal.eu{background:var(--ink);color:var(--bg);border-radius:14px 14px 4px 14px;margin:0 0 12px 40px}.pt{padding-left:16px;position:relative}.pt::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--elo)}
+#papo .chips button{text-align:left}#papo .chips button:disabled{opacity:.5}.fo ol{padding-left:22px}.fo li{margin-bottom:8px}
 #pronto{position:fixed;left:16px;right:16px;bottom:calc(80px + env(safe-area-inset-bottom,0px));margin:0 auto;max-width:440px;padding:14px 18px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:700;text-align:center;z-index:9}
