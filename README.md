@@ -1,0 +1,16 @@
+# Trilha do Tarot
+
+App para aprender tarot (baralho Waite-Smith) em lições curtas. Funciona sem internet depois da primeira abertura.
+
+- 32 lições, 212 consultas para praticar, 10 tipos de tiragem e as 78 cartas.
+- O progresso e o diário ficam só no aparelho de quem usa. Nada é enviado a servidores.
+- Em **Ajustes**: modo escuro, levar o progresso de uma versão para outra e cópia de segurança.
+
+## Para alterar
+
+São arquivos simples, sem etapa de montagem. Depois de mudar qualquer um, troque o valor de `VERSAO` em `sw.js`; sem isso, os celulares continuam com a versão guardada.
+
+## Créditos
+
+- Ilustrações: Pamela Colman Smith, 1909, em domínio público nos Estados Unidos. Digitalizações do Wikimedia Commons, via pacote `tarot-elements`.
+- Fontes Almendra e Alegreya Sans, licença SIL Open Font License (textos em `fontes/`).

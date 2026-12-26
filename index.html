@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Trilha do Tarot</title>
+<meta name="description" content="Aprenda tarot em lições curtas, com 212 consultas para praticar. Funciona sem internet.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="fontes/fontes.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<meta name="apple-mobile-web-app-title" content="Tarot">
+<meta name="theme-color" content="#f8d548" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#5a4609" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="estilo.css">
+<script>try{const m=localStorage.getItem("tarot-modo");if(m==="claro"||m==="escuro")document.documentElement.dataset.modo=m}catch{}</script>
+</head>
+<body>
+<main id="tela"></main>
+<nav id="abas" aria-label="Seções"></nav>
+<dialog id="folha"></dialog>
+<p id="pronto" role="status" hidden></p>
+<script src="offline.js"></script>
+<script src="cartas.js"></script>
+<script src="conteudo.js"></script>
+<script src="historias1.js"></script>
+<script src="historias2.js"></script>
+<script src="historias3.js"></script>
+<script src="historias4.js"></script>
+<script src="historias-fim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
